@@ -1,0 +1,1 @@
+This wiki is a guide. The [repository docs](https://github.com/Mehrn0ush/libtea-rs/tree/main/docs) are versioned with the code and are authoritative. libtea-rs is independent and not affiliated with CycloneDX or Ecma.
